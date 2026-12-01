@@ -5,45 +5,24 @@
     font-family: "Yeseva One", serif;
     font-weight: 400;
     font-style: normal;
-
-
 }
 
 p {
     font-family: "Josefin Sans", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: weight;
+    font-weight: 400;
     font-style: normal;
 }
 
 body {
     background-color: #111111;
     color: #FFFFFF;
-
-
-}
-
-.titulo {
-    grid-column: span 2 / span 2;
-
-}
-
-.img-certificado {
-    grid-row-start: 2;
-
-}
-
-.lista {
-    grid-row-start: 2;
-}
-
-.lista li {
-    list-style: none;
-    ;
 }
 
 mark {
     background-color: #d0c4df;
+    color: #21132F;
+    border-radius: 5px;
+    padding: 3px 6px;
 }
 
 /*
@@ -52,69 +31,52 @@ mark {
 
 .cabecalho-portfolio {
     display: flex;
-    justify-content: space-around;
+    justify-content: center;
     align-items: center;
     padding: 25px 8%;
     background-color: #21132F;
     border-bottom: 1px solid #65418A;
-    height: 8vh;
 }
-
 
 .menu-portfolio {
     display: flex;
-    justify-content: space-around;
+    justify-content: center;
     align-items: center;
-    gap: 25px;
+    gap: 35px;
+    width: 100%;
 }
 
 .menu-portfolio a {
     color: #FFFFFF;
     text-decoration: none;
-
-}
-
-.hamburguer {
-    display: none;
-    border: none;
-    background: none;
-    border-top: 3px solid #FFFFFF;
-    cursor: pointer;
-}
-
-.hamburguer::before,
-.hamburguer::after {
-    content: " ";
-    display: block;
-    width: 30px;
-    height: 3px;
-    background: #FFFFFF;
-    margin-top: 5px;
+    transition: 0.2s;
 
 }
 
 .menu-portfolio a:hover {
     color: #C4A7F5;
-
 }
-
 
 .nav-lista {
     list-style: none;
     display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+
 }
 
 .nav-lista li {
-    letter-spacing: 3px;
-    margin-left: 32px;
+    letter-spacing: 2px;
 }
 
-/* 
+
+/*
    APRESENTAÇÃO
- */
+*/
 
 .apresentacao {
-    min-height: 450px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -122,14 +84,6 @@ mark {
     text-align: center;
 }
 
-.conteudo-apresentacao {
-    max-width: 850px;
-}
-
-.destaque {
-    color: #C4A7F5;
-    margin-bottom: 15px;
-}
 
 .conteudo-apresentacao h1 {
     font-size: 45px;
@@ -140,32 +94,33 @@ mark {
     color: #C4A7F5;
 }
 
-
 .botao-portfolio {
     display: inline-block;
     padding: 13px 25px;
     border: 1px solid #8B5CF6;
     border-radius: 8px;
     color: #FFFFFF;
-    background-color: #65418A;
-
+    background: rgba(138, 43, 226, 0.25);
+    transition: 0.2s;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
 }
 
 .botao-portfolio:hover {
     background-color: #8B5CF6;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 8px 32px 0 rgba(157, 78, 221, 0.5);
+    transform: translateY(-2px);
 }
 
-
-
-/* 
+/*
    SEÇÕES
- */
-
+*/
 
 .secao-sobre,
 .secao-tecnologias,
 .secao-projetos {
-    padding: 80px 8%;
+    padding: 80px;
 }
 
 .secao-sobre h2,
@@ -187,100 +142,193 @@ mark {
     margin: 0 auto 40px;
 }
 
-
-/* 
+/*
    HABILIDADES
- */
+*/
 
 .cartoes-habilidades {
     display: flex;
     flex-wrap: wrap;
+    align-items: stretch;
     gap: 25px;
     margin-top: 50px;
 }
 
+/* Card de habilidades extras */
+
 .cartao-habilidade {
+    flex: 1 1 400px;
+    min-width: 0;
     padding: 30px;
-    text-align: center;
     border: 1px solid #8B5CF6;
     border-radius: 15px;
     background-color: transparent;
     transition: 0.2s;
-    width: 100%;
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: repeat(3, 1fr);
-    gap: 2px;
-
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
 }
 
-.certificados {
-    padding: 30px;
+
+.titulo {
+    width: 100%;
     text-align: center;
-    border: 1px solid #8B5CF6;
-    border-radius: 15px;
-    background-color: transparent;
-    transition: 0.2s;
-    width: 100%;
 }
 
-.cartao-habilidade:hover {
-    box-shadow: 0 0 18px rgba(196, 167, 245, 0.45);
-    border-color: #C4A7F5;
+.titulo h3 {
+    color: #C4A7F5;
+    font-size: 24px;
+    margin-bottom: 15px;
 }
 
-.certificados:hover {
-    box-shadow: 0 0 18px rgba(196, 167, 245, 0.45);
-    border-color: #C4A7F5;
-}
-
-.certificados p {
+.titulo p {
     color: #B8B0C2;
     line-height: 1.6;
+}
+
+/* Certificado principal */
+
+.img-certificado {
+    flex: 1 1 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img-certificado a {
+    display: flex;
+    justify-content: center;
+}
+
+.img-certificado img {
+    width: 70%;
+    height: auto;
+    border: 1px solid #65418A;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.img-certificado img:hover {
+    border-color: #C4A7F5;
+    box-shadow: 0 0 15px rgba(196, 167, 245, 0.35);
+}
+
+/* Lista de habilidades */
+
+.lista {
+    flex: 1 1 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+.lista ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.lista li {
+    list-style: none;
+    color: #FFFFFF;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.lista li mark {
+    display: inline-block;
+}
+
+.lista .icon {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    transition: 0.2s;
+}
+
+.lista .icon:hover {
+    transform: rotate(-10deg);
+}
+
+/* Card dos demais certificados */
+
+.certificados {
+    flex: 1 1 400px;
+    min-width: 0;
+    padding: 30px;
+    border: 1px solid #8B5CF6;
+    border-radius: 15px;
+    background-color: transparent;
+    transition: 0.2s;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
 }
 
 .certificados h3 {
+    width: 100%;
+    text-align: center;
+    color: #C4A7F5;
     font-size: 24px;
-    margin-bottom: 15px;
+    margin-bottom: 10px;
+}
+
+.certificados a {
+    display: flex;
+    justify-content: center;
+    flex: 1 1 150px;
+    max-width: 220px;
 }
 
 .certificados img {
-    width: 150px;
+    width: 100%;
+    height: auto;
+    border: 1px solid #65418A;
+    border-radius: 8px;
+    transition: 0.2s;
 }
 
-.cartao-habilidade img {
-    width: 150px;
-
+.certificados img:hover {
+    border-color: #C4A7F5;
+    box-shadow: 0 0 15px rgba(196, 167, 245, 0.35);
 }
 
-.cartao-habilidade h3 {
-    font-size: 24px;
-    margin-bottom: 15px;
+.cartao-habilidade:hover,
+.certificados:hover {
+    border-color: #C4A7F5;
+    box-shadow: 0 0 18px rgba(196, 167, 245, 0.45);
 }
 
-.cartao-habilidade p {
-    color: #B8B0C2;
-    line-height: 1.6;
-}
-
-/* 
+/*
    TECNOLOGIAS
- */
+*/
 
 .lista-tecnologias {
-    display: grid;
-    grid-template-columns: repeat(6, 1fr);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 20px;
 }
 
 .cartao-tecnologia {
     flex: 1 1 130px;
+    max-width: 180px;
     padding: 25px 15px;
     border: 1px solid #8B5CF6;
     border-radius: 12px;
     text-align: center;
     background-color: transparent;
     transition: 0.2s;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .cartao-tecnologia:hover {
@@ -288,18 +336,20 @@ mark {
     border-color: #C4A7F5;
 }
 
-.cartao-tecnologia p {
-    color: #FFFFFF;
-}
-
 .cartao-tecnologia img {
     width: 80px;
-    border-radius: 40px;
+    max-width: 100%;
+    height: 80px;
+    object-fit: contain;
+    border-radius: 15px;
 }
 
 /*
    PROJETOS
 */
+a {
+    text-decoration: none;
+}
 
 .lista-projetos {
     display: flex;
@@ -322,20 +372,29 @@ mark {
 .cartao-projeto:hover {
     border-color: #C4A7F5;
     box-shadow: 0 0 20px rgba(196, 167, 245, 0.5);
-
 }
 
-.cartao-projeto img {
+
+
+.cartao-projeto>img {
     width: 100%;
     height: 190px;
     object-fit: cover;
     background-color: #65418A;
 }
 
+.ferramentas-projeto {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
 .ferramentas-projeto img {
-    width: 50px;
-    height: 50px;
-    border-radius: 15px;
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    border-radius: 10px;
 }
 
 .conteudo-cartao {
@@ -364,6 +423,7 @@ mark {
     border-radius: 8px;
     text-align: center;
     color: #FFFFFF;
+    transition: 0.2s;
 }
 
 .link-projeto:hover {
@@ -371,72 +431,518 @@ mark {
     box-shadow: 0 0 15px rgba(196, 167, 245, 0.5);
 }
 
+/*
+   FOOTER
+*/
+
 footer {
-    padding: 25px 8%;
+    padding: 35px 8%;
     background-color: #21132F;
     border-top: 1px solid #65418A;
     display: flex;
-    justify-content: space-around;
+    justify-content: center;
     align-items: center;
 }
 
-footer img {
-    width: 50px;
-    border-radius: 15px;
+.img-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+.img-footer a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    border: 1px solid #65418A;
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+.img-footer a:hover {
+    border-color: #C4A7F5;
+    background-color: #65418A;
+    box-shadow: 0 0 15px rgba(196, 167, 245, 0.35);
+}
+
+.img-footer img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
 }
 
 
+/* 
+   COMPUTADOR
+*/
 
-@media (min-width: 1024px) {}
+@media (min-width: 1024px) {
+    p {
+        font-size: 18px;
+    }
 
-@media (min-width:768px) and (max-width:1023px) {}
+    .secao-sobre,
+    .secao-tecnologias,
+    .secao-projetos {
+        padding: 90px 8%;
+    }
 
-@media (max-width:767px) {
+    .cartao-habilidade {
+        flex-basis: 400px;
+    }
 
+    .certificados {
+        flex-basis: 400px;
+    }
+
+    .cartao-projeto {
+        flex-basis: calc(25% - 19px);
+        min-width: 230px;
+    }
+
+    .lista-tecnologias {
+        gap: 25px;
+    }
+
+    .cartao-tecnologia {
+        flex-basis: 140px;
+    }
+
+    .img-footer {
+        gap: 40px;
+    }
+}
+
+
+/* 
+   TABLETS
+*/
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .cabecalho-portfolio {
+        padding: 25px 5%;
+    }
+
+    .nav-lista {
+        gap: 25px;
+    }
+
+    .nav-lista li {
+        letter-spacing: 1px;
+    }
+
+    .apresentacao {
+        min-height: 400px;
+        padding: 60px 5%;
+    }
+
+    .conteudo-apresentacao h1 {
+        font-size: 38px;
+    }
+
+    .secao-sobre,
+    .secao-tecnologias,
+    .secao-projetos {
+        padding: 65px 5%;
+    }
+
+    .cartoes-habilidades {
+        gap: 20px;
+    }
+
+    .cartao-habilidade {
+        flex-basis: 100%;
+        padding: 35px;
+    }
+
+
+
+    .lista {
+        flex: 1 1 250px;
+    }
+
+    .certificados {
+        flex-basis: 100%;
+    }
+
+    .certificados a {
+        flex: 1 1 150px;
+    }
+
+    .lista-tecnologias {
+        gap: 15px;
+    }
+
+    .cartao-tecnologia {
+        flex-basis: 140px;
+    }
+
+    .lista-projetos {
+        gap: 20px;
+    }
+
+    .cartao-projeto {
+        flex-basis: calc(50% - 10px);
+        min-width: 250px;
+    }
+
+    .cartao-projeto>img {
+        height: 200px;
+    }
+
+    footer {
+        padding: 30px 5%;
+    }
+
+    .img-footer {
+        gap: 25px;
+    }
+}
+
+
+/* 
+   CELULAR
+*/
+
+@media (max-width: 767px) {
+
+
+
+    /* MENU */
+
+    .cabecalho-portfolio {
+        padding: 20px;
+        min-height: 70px;
+    }
+
+    .menu-portfolio {
+        justify-content: flex-end;
+    }
+
+
+    .nav-lista li {
+        margin-left: 0;
+        letter-spacing: 1px;
+    }
+
+    .nav-lista a {
+        font-size: 22px;
+    }
+
+    /* APRESENTAÇÃO */
+
+    .apresentacao {
+        min-height: 350px;
+        padding: 60px 20px;
+    }
+
+    .conteudo-apresentacao {
+        width: 100%;
+    }
+
+    .conteudo-apresentacao h1 {
+        font-size: 32px;
+        line-height: 1.4;
+    }
+
+    .botao-portfolio {
+        max-width: 100%;
+    }
+
+    /* SEÇÕES */
+
+    .secao-sobre,
+    .secao-tecnologias,
+    .secao-projetos {
+        padding: 55px 20px;
+    }
+
+    .secao-sobre h2,
+    .secao-tecnologias h2,
+    .secao-projetos h2 {
+        font-size: 25px;
+        line-height: 1.4;
+    }
+
+    .secao-sobre>p,
+    .secao-tecnologias>p,
+    .secao-projetos>p {
+        line-height: 1.8;
+        margin-bottom: 30px;
+    }
+
+    /* HABILIDADES */
+
+    .cartoes-habilidades {
+        flex-direction: column;
+        gap: 25px;
+        margin-top: 30px;
+    }
+
+    .cartao-habilidade {
+        width: 100%;
+        flex-basis: auto;
+        padding: 25px 18px;
+        gap: 30px;
+    }
+
+    .titulo {
+        width: 100%;
+    }
+
+    .titulo h3 {
+        font-size: 22px;
+        line-height: 1.4;
+    }
+
+    .titulo p {
+        line-height: 1.7;
+    }
+
+    .img-certificado {
+        flex-basis: 100%;
+    }
+
+    .img-certificado img {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .lista {
+        flex-basis: 100%;
+    }
+
+    .lista ul {
+        gap: 20px;
+    }
+
+    .lista li {
+        line-height: 1.9;
+    }
+
+    .lista .icon {
+        width: 70px;
+        height: 70px;
+    }
+
+    /* CERTIFICADOS */
+
+    .certificados {
+        flex-basis: auto;
+        width: 100%;
+        padding: 25px 15px;
+        gap: 15px;
+    }
+
+    .certificados h3 {
+        font-size: 22px;
+        line-height: 1.4;
+    }
+
+    .certificados a {
+        flex: 1 1 120px;
+        max-width: 100%;
+    }
+
+    .certificados img {
+        width: 100%;
+    }
+
+    /* TECNOLOGIAS */
+
+    .lista-tecnologias {
+        gap: 15px;
+    }
+
+    .cartao-tecnologia {
+        flex: 1 1 calc(50% - 15px);
+        max-width: none;
+        min-width: 0;
+        padding: 20px 10px;
+    }
+
+    .cartao-tecnologia img {
+        width: 65px;
+        height: 65px;
+    }
+
+    /* PROJETOS */
+
+    .lista-projetos {
+        flex-direction: column;
+        gap: 25px;
+        margin-top: 30px;
+    }
+
+    .cartao-projeto {
+        flex: 1 1 auto;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .cartao-projeto>img {
+        height: 220px;
+    }
+
+    .conteudo-cartao {
+        padding: 20px;
+    }
+
+    .conteudo-cartao h3 {
+        line-height: 1.5;
+    }
+
+    .ferramentas-projeto {
+        gap: 12px;
+    }
+
+    .ferramentas-projeto img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .link-projeto {
+        width: 100%;
+    }
+
+    /* FOOTER */
+
+    footer {
+        padding: 30px 20px;
+    }
+
+    .img-footer {
+        gap: 20px;
+    }
+
+    .img-footer a {
+        padding: 10px;
+    }
+
+    .img-footer img {
+        width: 30px;
+        height: 30px;
+    }
+}
+
+/* BOTÃO HAMBURGUER */
+
+.hamburguer {
+    display: none;
+    width: 35px;
+    height: 30px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 3px;
+    z-index: 3;
+}
+
+.hamburguer span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: #FFFFFF;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+/* MENU CELULAR */
+
+@media (max-width: 767px) {
+
+    .cabecalho-portfolio {
+        justify-content: flex-end;
+        padding: 20px;
+    }
+
+    .menu-portfolio {
+        justify-content: flex-end;
+    }
+
+    .hamburguer {
+        display: flex;
+    }
 
     .nav-lista {
         position: fixed;
         top: 0;
         left: 0;
-        width: 100vw;
+        width: 100%;
         height: 100vh;
+        height: 100dvh;
         background-color: #21132F;
+        display: flex;
         flex-direction: column;
+        justify-content: center;
         align-items: center;
-        justify-content: space-around;
-        clip-path: circle(100px at 90% -15%);
-        gap: 0;
-        transition: 1s ease-out;
+        gap: 45px;
+        opacity: 0;
+        visibility: hidden;
         pointer-events: none;
-
-
-    }
-
-    .menu-portfolio.active .nav-lista {
-        clip-path: circle(1500px at 90% -15%);
-        pointer-events: all;
-    }
-
-    .menu-portfolio .nav-lista a {
-        opacity: 1;
+        transition: 0.3s;
+        z-index: 2;
     }
 
     .nav-lista li {
-        margin-left: 0;
-        opacity: 0;
-
-    }
-
-    .hamburguer {
-        display: block;
-        z-index: 1;
+        margin: 0;
+        opacity: 1;
     }
 
     .nav-lista a {
-        font-size: 24px;
-        opacity: 0;
+        font-size: 23px;
+        color: #FFFFFF;
     }
 
 
 
+    .menu-portfolio.active .nav-lista {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: all;
+    }
+
+
+    .menu-portfolio.active .hamburguer span:nth-child(1) {
+        transform: translateY(10px) rotate(45deg);
+    }
+
+    .menu-portfolio.active .hamburguer span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-portfolio.active .hamburguer span:nth-child(3) {
+        transform: translateY(-10px) rotate(-45deg);
+    }
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: #8B5CF6;
+    margin: 25px 0;
+}
+
+.lista li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: #21132F;
+    border: 1px solid #8B5CF6;
+    border-radius: 10px;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+}
+
+.lista li:hover {
+    background-color: #38204F;
+    box-shadow: 0 0 10px #8B5CF6;
 }
